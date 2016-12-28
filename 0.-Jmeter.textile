@@ -1,0 +1,1 @@
+certificate: import D:\apache-jmeter-3.1\bin\ApacheJMeterTemporaryRootCA.crt to FireFox
